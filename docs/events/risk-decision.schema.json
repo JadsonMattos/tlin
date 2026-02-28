@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "com.portfolio.antifraud.events.risk-decision.v1",
+  "title": "RiskDecisionEventV1",
+  "type": "object",
+  "required": [
+    "eventId",
+    "transactionId",
+    "score",
+    "decision",
+    "reasonCodes",
+    "occurredAt"
+  ],
+  "properties": {
+    "eventId": { "type": "string" },
+    "transactionId": { "type": "string" },
+    "score": { "type": "integer", "minimum": 0, "maximum": 1000 },
+    "decision": {
+      "type": "string",
+      "enum": ["APPROVE", "REVIEW", "BLOCK"]
+    },
+    "reasonCodes": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "occurredAt": { "type": "string", "format": "date-time" }
+  }
+}

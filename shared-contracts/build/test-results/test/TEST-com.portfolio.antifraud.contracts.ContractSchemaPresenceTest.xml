@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.portfolio.antifraud.contracts.ContractSchemaPresenceTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-02-28T21:26:37" hostname="fedora" time="0.087">
+  <properties/>
+  <testcase name="all event schemas have required fields()" classname="com.portfolio.antifraud.contracts.ContractSchemaPresenceTest" time="0.087"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

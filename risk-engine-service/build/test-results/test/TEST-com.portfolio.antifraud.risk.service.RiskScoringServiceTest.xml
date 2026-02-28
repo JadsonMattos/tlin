@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.portfolio.antifraud.risk.service.RiskScoringServiceTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-02-28T21:26:35" hostname="fedora" time="0.086">
+  <properties/>
+  <testcase name="should approve low-risk transaction()" classname="com.portfolio.antifraud.risk.service.RiskScoringServiceTest" time="0.064"/>
+  <testcase name="should block when multiple high-risk signals are present()" classname="com.portfolio.antifraud.risk.service.RiskScoringServiceTest" time="0.016"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

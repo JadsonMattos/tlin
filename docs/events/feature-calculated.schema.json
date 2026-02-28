@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "com.portfolio.antifraud.events.feature-calculated.v1",
+  "title": "FeatureCalculatedEventV1",
+  "type": "object",
+  "required": [
+    "eventId",
+    "transactionId",
+    "accountId",
+    "amount",
+    "velocity1m",
+    "velocity5m",
+    "amountDeviationScore",
+    "newDevice",
+    "geolocationMismatch",
+    "occurredAt"
+  ],
+  "properties": {
+    "eventId": { "type": "string" },
+    "transactionId": { "type": "string" },
+    "accountId": { "type": "string" },
+    "amount": { "type": "number", "minimum": 0 },
+    "velocity1m": { "type": "integer", "minimum": 0 },
+    "velocity5m": { "type": "integer", "minimum": 0 },
+    "amountDeviationScore": { "type": "number", "minimum": 0 },
+    "newDevice": { "type": "boolean" },
+    "geolocationMismatch": { "type": "boolean" },
+    "occurredAt": { "type": "string", "format": "date-time" }
+  }
+}

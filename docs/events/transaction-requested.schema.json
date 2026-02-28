@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "com.portfolio.antifraud.events.transaction-requested.v1",
+  "title": "TransactionRequestedEventV1",
+  "type": "object",
+  "required": [
+    "eventId",
+    "transactionId",
+    "accountId",
+    "deviceId",
+    "amount",
+    "currency",
+    "ipAddress",
+    "merchantCategory",
+    "occurredAt"
+  ],
+  "properties": {
+    "eventId": { "type": "string" },
+    "transactionId": { "type": "string" },
+    "accountId": { "type": "string" },
+    "deviceId": { "type": "string" },
+    "amount": { "type": "number", "minimum": 0 },
+    "currency": { "type": "string", "minLength": 3, "maxLength": 3 },
+    "ipAddress": { "type": "string" },
+    "merchantCategory": { "type": "string" },
+    "occurredAt": { "type": "string", "format": "date-time" }
+  }
+}
